@@ -1,24 +1,18 @@
 ---
 layout: single
 title: "Assignment 3"
-excerpt: "Mapping Saint-Sauveur in the 1890-91 Quebec City Pocket Directory with LLMs<br>By Alyaa Alzahmi"
+excerpt: ""
+tagline: "Mapping Saint-Sauveur in the 1890–91 Quebec City Pocket Directory with LLMs — By Alyaa Alzahmi"
 date: 2026-12-05
 show_date: true
 read_time: true
 toc: true
 toc_label: "Contents"
 toc_sticky: true
-categories:
-  - Blog
-tags:
-  - Assignments F26
-  - LLMs
-  - spatial
 header:
   teaser: /assets/images/qc.jpg
   overlay_image: /assets/images/qc.jpg
   overlay_filter: 0.5
----
 ---
 
 <iframe src="{{ '/assets/maps/quebec_1890_D_map_anonymized.html' | relative_url }}"
