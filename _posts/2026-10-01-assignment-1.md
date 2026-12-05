@@ -3,7 +3,8 @@
 layout: single
 title: "Assignment 1"
 date: 2026-10-01
-excerpt: ""
+excerpt: "By Alyaa Alzahmi"
+
 header:
   teaser: /assets/images/greece-banner.jpg
 
