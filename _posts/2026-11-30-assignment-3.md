@@ -21,4 +21,4 @@ header:
 
 *Interactive map of 264 residents with surnames beginning with D, from the Saint-Sauveur section of the Quebec City Pocket Directory (1890–91), pp. 213–218.*
 
-[Download the dataset (CSV)](/assets/data/quebec_1890_D_anonymized.csv){: .btn .btn--primary}
+<a href="{{ '/assets/data/quebec_1890_D_anonymized.csv' | relative_url }}" class="btn btn--primary" download>Download the dataset (CSV)</a>
