@@ -4,7 +4,7 @@ title: "Assignment 3"
 date: 2026-11-30
 excerpt: "By Alyaa Alzahmi"
 header:
-  teaser: /assets/images/qc.jpeg
+  teaser: /assets/images/qc.jpg
 
 ---
 
