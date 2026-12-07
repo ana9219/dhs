@@ -48,7 +48,7 @@ I then asked it to extract the D entries:
 
 **Prompt 2 - First extraction (ChatGPT)**
 
-> *Extract all the D entries visible on this page, starting below the bold D. Return a CSV with these columns: name, occupation, address, second_address, and notes. Use one row per entry and keep wrapped lines together. Copy spelling, abbreviations, punctuation, and address ranges as they appear on the page. Leave missing fields blank and flag anything unclear in notes.*
+> *Extract the first five D entries visible on this page, starting below the bold D. Return a CSV with these columns: name, occupation, address, second_address, and notes. Use one row per entry and keep wrapped lines together. Copy spelling, abbreviations, punctuation, and address ranges as they appear on the page. Leave missing fields blank and flag anything unclear in notes.*
 
 [![The first five D entries as printed]({{ '/assets/images/First_five.png' | relative_url }})]({{ '/assets/images/First_five.png' | relative_url }})
 
@@ -57,6 +57,10 @@ I then asked it to extract the D entries:
 [![ChatGPT's extraction of the first five entries]({{ '/assets/images/AI_response_2.png' | relative_url }})]({{ '/assets/images/AI_response_2.png' | relative_url }})
 
 *Figure 4. ChatGPT's extraction of the same five entries.*
+
+Seeing that the extraction well, I asked it to extract the remaining from page 213
+
+> *Extract all the D entries visible on page 213, starting below the bold D. Return a CSV with these columns: name, occupation, address, second_address, and notes. Use one row per entry and keep wrapped lines together. Copy spelling, abbreviations, punctuation, and address ranges as they appear on the page. Leave missing fields blank and flag anything unclear in notes.*
 
 [![ChatGPT's CSV of page 213]({{ '/assets/images/sample_data.png' | relative_url }})]({{ '/assets/images/sample_data.png' | relative_url }})
 
