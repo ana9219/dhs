@@ -297,3 +297,6 @@ All the files from this project are available below. Names in the dataset have b
 - InstaMaps (Google Sheets extension), used for geocoding.
 - Nominatim / OpenStreetMap, accessed through R (Posit Cloud), used for geocoding.
 - Mapbox, base map.
+
+
+★ Ready for grading ★
