@@ -1,0 +1,325 @@
+person_id,geocode_query,second_geocode_query,Latitude,Longitude
+P001,"4 rue Hamel, Saint-Sauveur, Québec City, Québec, Canada",,46.8159738,-71.2083654
+P002,"4 St. Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8123418,-71.2434828
+P003,"4 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8123418,-71.2434828
+P004,"8 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8091379,-71.2296915
+P005,"141 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P006,"54 Jacques-Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.82495108,-71.23589663
+P007,"6 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8091379,-71.2296915
+P008,"18 Metcalf, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P009,"54 Jacques-Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.82495108,-71.23589663
+P010,"59 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8087936,-71.229909
+P011,"57 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8087962,-71.2299036
+P012,"53 Boisseau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P013,"45 Metcalf, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P014,"158 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8117299,-71.2435939
+P015,"81 St Ignace, Saint-Sauveur, Québec City, Québec, Canada",,46.8095092,-71.2427929
+P016,"109 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8086598,-71.2302383
+P017,"38 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8112805,-71.2319602
+P018,"15 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7987296,-71.2485013
+P019,"13-15 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7987296,-71.2485013
+P020,"78 Signaï, Saint-Sauveur, Québec City, Québec, Canada",,46.8097702,-71.2315559
+P021,"58 Ste Elizabeth, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P022,"88 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P023,"61 Bédard, Saint-Sauveur, Québec City, Québec, Canada",,46.8130429,-71.2369946
+P024,"19 Franklin, Saint-Sauveur, Québec City, Québec, Canada",,46.80936412,-71.22993493
+P025,"61 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P026,"10 St Théophile, Saint-Sauveur, Québec City, Québec, Canada",,46.881688,-71.1627164
+P027,"76 Boisseau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P028,"76 Boisseau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P029,"17 Sauvageau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P030,"7 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P031,"3 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.810377,-71.2298452
+P032,"42 St George, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P033,"36 Metcalf, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P034,"43 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7986896,-71.2488526
+P035,"95 Massue, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P036,"65 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8127652,-71.2441374
+P037,"74 Bagot, Saint-Sauveur, Québec City, Québec, Canada",,46.8114348,-71.2331941
+P038,"80 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8105616,-71.2323996
+P039,"52 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P040,"358 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8122455,-71.238644
+P041,"74 Bagot, Saint-Sauveur, Québec City, Québec, Canada",,46.8114348,-71.2331941
+P042,"11 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P043,"83 St Augustin, Saint-Sauveur, Québec City, Québec, Canada",,46.812551,-71.2460921
+P044,"293 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8120502,-71.2374548
+P045,"60 Ste Monique, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P046,"40 Franklin, Saint-Sauveur, Québec City, Québec, Canada",,46.8095397,-71.2300036
+P047,"37 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8110894,-71.2318339
+P048,"22 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.8152635,-71.2316952
+P049,"45 St Ignace, Saint-Sauveur, Québec City, Québec, Canada",,46.8095092,-71.2427929
+P050,"7 Herschell, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P051,"59 rue Hamel, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P052,"7 Herschell, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P053,"37 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8110894,-71.2318339
+P054,"Avenue Renaud, Saint-Sauveur, Québec City, Québec, Canada",,46.81287,-71.2404731
+P055,"83 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.81089579,-71.23183398
+P056,"74 Bayard, Saint-Sauveur, Québec City, Québec, Canada",,46.808931,-71.2367739
+P057,"32 Bagot, Saint-Sauveur, Québec City, Québec, Canada",,46.8114348,-71.2331941
+P058,"95 Massue, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P059,"78 Bagot, Saint-Sauveur, Québec City, Québec, Canada",,46.8114348,-71.2331941
+P060,"68 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.8109137,-71.229492
+P061,"263 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.811929,-71.2366
+P062,"10 Jacques-Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P063,"68 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.8109137,-71.229492
+P064,"10 Jacques Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P065,"4 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8116595,-71.2321253
+P066,"85½ Massue, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P067,"31 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.8104209,-71.2296216
+P068,"95 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8125397,-71.2436964
+P069,"20 Chenest, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P070,"29 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7986896,-71.2488526
+P071,"50 St Augustin, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P072,"55 St Henri, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P073,"26 Bagot, Saint-Sauveur, Québec City, Québec, Canada",,46.8114348,-71.2331941
+P074,"50 St Augustin, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P075,"75 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P076,"33-35 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8110759,-71.2298712
+P077,"60 Ste Gertrude, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P078,"66 Metcalf, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P079,"71 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P080,"66 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8107527,-71.2321177
+P081,"61 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P082,"74 Bagot, Saint-Sauveur, Québec City, Québec, Canada",,46.8114348,-71.2331941
+P083,"10 Falardeau, Saint-Sauveur, Québec City, Québec, Canada",,46.8141462,-71.2377619
+P084,"98 Massue, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P085,"24 Ste Ursule, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P086,"131 Bayard, Saint-Sauveur, Québec City, Québec, Canada",,46.8113732,-71.2399019
+P087,"23 Ste Thérèse, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P088,"19 Ste Thérèse, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P089,"49 St Anne, Saint-Sauveur, Québec City, Québec, Canada",,46.8056569,-71.2454722
+P090,"60 Ste Gertrude, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P091,"113 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8086443,-71.2302689
+P092,"34 St Ambroise, Saint-Sauveur, Québec City, Québec, Canada",,46.8149023,-71.2389409
+P093,"27 Ste Hélène, Saint-Sauveur, Québec City, Québec, Canada",,46.8126955,-71.2250859
+P094,"80 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.8109374,-71.2293928
+P095,"7 St Joachim, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P096,"90 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.8151388,-71.2353109
+P097,"138 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8064982,-71.2886713
+P098,"40 Franklin, Saint-Sauveur, Québec City, Québec, Canada",,46.8095397,-71.2300036
+P099,"4 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8116595,-71.2321253
+P100,"93 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P101,"20 St Henri, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P102,"26 St Bonaventure, Saint-Sauveur, Québec City, Québec, Canada",,46.808689,-71.24469
+P103,"Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8064331,-71.2342516
+P104,"18-20 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8090806,-71.2297141
+P105,"8 St Joachim, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P106,"20 Ste Elizabeth, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P107,,,,
+P108,"9 Joséphine, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P109,"126 Sauvageau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P110,"2 Wolfe, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P111,"371 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8118325,-71.2384939
+P112,"41 Franklin, Saint-Sauveur, Québec City, Québec, Canada",,46.80924786,-71.23023086
+P113,"120 Bayard, Saint-Sauveur, Québec City, Québec, Canada",,46.8113732,-71.2399019
+P114,"31 Metcalf, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P115,"30 St Jérôme, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P116,"53 Boisseau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P117,"7 Joséphine, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P118,"63 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.81097998,-71.23183394
+P119,"66 Franklin, Saint-Sauveur, Québec City, Québec, Canada",,46.80942659,-71.23031733
+P120,"42 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8112658,-71.2299209
+P121,"26 Victoria, Saint-Sauveur, Québec City, Québec, Canada",,46.8090672,-71.2336469
+P122,"10 Ste Hélène, Saint-Sauveur, Québec City, Québec, Canada",,46.8126955,-71.2250859
+P123,"18 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8112666,-71.2301513
+P124,"52 Victoria, Saint-Sauveur, Québec City, Québec, Canada",,46.8090672,-71.2336469
+P125,"11 Demers, Saint-Sauveur, Québec City, Québec, Canada",,46.8107103,-71.2307604
+P126,"28 Victoria, Saint-Sauveur, Québec City, Québec, Canada",,46.8090672,-71.2336469
+P127,"138 St Germain, Saint-Sauveur, Québec City, Québec, Canada",,46.8083791,-71.2371882
+P128,"53 Jacques-Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P129,"107 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P130,"90 St Valier, Saint-Sauveur, Québec City, Québec, Canada","1 St Ambroise, Saint-Sauveur, Québec City, Québec, Canada",46.8116068,-71.2332259
+P131,"90 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8116068,-71.2332259
+P132,"18 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8112666,-71.2301513
+P133,"61 Bedard, Saint-Sauveur, Québec City, Québec, Canada",,46.8130429,-71.2369946
+P134,"93 St Germain, Saint-Sauveur, Québec City, Québec, Canada",,46.8109956,-71.2405686
+P135,"82 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.8109413,-71.2293763
+P136,"95 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8113247,-71.2330983
+P137,"212 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.812034,-71.2352993
+P138,"73 Bagot, Saint-Sauveur, Québec City, Québec, Canada",,46.8112907,-71.233153
+P139,"75 Victoria, Saint-Sauveur, Québec City, Québec, Canada",,46.8090672,-71.2336469
+P140,"84 Bayard, Saint-Sauveur, Québec City, Québec, Canada",,46.808931,-71.2367739
+P141,"6 Ste Marie, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P142,"29 St Louis, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P143,"74 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P144,"74 Boisseau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P145,"83 St Germain, Saint-Sauveur, Québec City, Québec, Canada",,46.8083791,-71.2371882
+P146,"38 Bagot, Saint-Sauveur, Québec City, Québec, Canada",,46.8114348,-71.2331941
+P147,"37 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8088892,-71.2297132
+P148,"103 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8086829,-71.2301925
+P149,"92 St Sauveur, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P150,"56 St Henri, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P151,"56 St Henri, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P152,"50 Ste Elizabeth, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P153,"50 Ste Elisabeth, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P154,"46 Ste Elizabeth, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P155,"80 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.81141,-71.2328404
+P156,"23 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7986896,-71.2488526
+P157,"76 Massue, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P158,"9 Ste Ursule, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P159,"23 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7986896,-71.2488526
+P160,"6 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P161,"21 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P162,"111 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P163,"111 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P164,"2 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P165,"70 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.8150651,-71.234051
+P166,"2 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P167,"24 Sauvageau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P168,"83 Ste Ursule, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P169,"76 Metcalf, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P170,"77 Ste Ursule, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P171,"81 Ste Ursule, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P172,"17 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7986896,-71.2488526
+P173,"58 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8113355,-71.2294615
+P174,"12 Bédard, Saint-Sauveur, Québec City, Québec, Canada",,46.8130429,-71.2369946
+P175,"48 Ste Thérèse, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P176,"9 Ste Marie, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P177,"13 St Mathias, Saint-Sauveur, Québec City, Québec, Canada",,46.8135871,-71.24128
+P178,"9 Ste Marie, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P179,"13 St Mathias, Saint-Sauveur, Québec City, Québec, Canada",,46.8135871,-71.24128
+P180,"16 St Michel, Saint-Sauveur, Québec City, Québec, Canada",,45.87893286,-74.18589934
+P181,"18 Signaï, Saint-Sauveur, Québec City, Québec, Canada",,46.8097702,-71.2315559
+P182,"128 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P183,"5 Ste Marie, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P184,"96 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.8149102,-71.2352477
+P185,"49 Albert, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P186,"55 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8087988,-71.2298982
+P187,"13 St Mathias, Saint-Sauveur, Québec City, Québec, Canada",,46.8135871,-71.24128
+P188,"71 Metcalf, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P189,"35 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P190,"32 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P191,"54 St Bonaventure, Saint-Sauveur, Québec City, Québec, Canada",,46.808689,-71.24469
+P192,"23 Falardeau, Saint-Sauveur, Québec City, Québec, Canada",,46.8141462,-71.2377619
+P193,"94 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8105317,-71.2324764
+P194,"95 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8108453,-71.231834
+P195,"6 St Mathias, Saint-Sauveur, Québec City, Québec, Canada",,46.8135871,-71.24128
+P196,"121 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8122107,-71.2433694
+P197,"15 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.8152635,-71.2316952
+P198,"54 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8113347,-71.2294802
+P199,"164 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8119569,-71.2344098
+P200,"19 St Felix, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P201,"11 Demers, Saint-Sauveur, Québec City, Québec, Canada",,46.8107103,-71.2307604
+P202,"15 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.8152635,-71.2316952
+P203,"9 St Joachim, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P204,"Avenue Taschereau, Saint-Sauveur, Québec City, Québec, Canada",,46.812625,-71.2386182
+P205,"8 Ste Anne, Saint-Sauveur, Québec City, Québec, Canada",,46.8056569,-71.2454722
+P206,"25 Bayard, Saint-Sauveur, Québec City, Québec, Canada",,46.808931,-71.2367739
+P207,"16 St Mathias, Saint-Sauveur, Québec City, Québec, Canada",,46.8135871,-71.24128
+P208,"105 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8086752,-71.2302078
+P209,"28 Massue, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P210,"26 Ste Thérèse, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P211,"26 St Germain, Saint-Sauveur, Québec City, Québec, Canada",,46.8083791,-71.2371882
+P212,"87 Ste Gertrude, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P213,"11 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.8104158,-71.2298604
+P214,"15 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.8103798,-71.229831
+P215,"243 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8118801,-71.2359479
+P216,"67 Metcalf, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P217,"124 Sauvageau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P218,"24 Arthémise, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P219,"87 Ste Gertrude, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P220,"1 Ste Catherine, Saint-Sauveur, Québec City, Québec, Canada",,46.8126952,-71.2358259
+P221,"38 Ste Ursule, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P222,"96 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8105167,-71.2325008
+P223,"6 St Jérôme, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P224,"87 Ste Gertrude, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P225,"40 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.8152511,-71.2322744
+P226,"243 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8118801,-71.2359479
+P227,"80 Signaï, Saint-Sauveur, Québec City, Québec, Canada",,46.8097702,-71.2315559
+P228,"124 Sauvageau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P229,"13 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.8103784,-71.2298381
+P230,"51 Bédard, Saint-Sauveur, Québec City, Québec, Canada",,46.8130429,-71.2369946
+P231,"St Agnès, Saint-Sauveur, Québec City, Québec, Canada",,46.8124587,-71.2399517
+P232,"82½ Signaï, Saint-Sauveur, Québec City, Québec, Canada",,46.8097702,-71.2315559
+P233,"93 Bédard, Saint-Sauveur, Québec City, Québec, Canada",,46.8130429,-71.2369946
+P234,"49 Jacques-Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P235,"102 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.814681,-71.2353956
+P236,"108 Ste Gertrude, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P237,"12 St Gabriel, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P238,"49 Jacques-Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P239,"128 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.814508,-71.2355104
+P240,"52 Ste Thérèse, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P241,"24 rue Hamel, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P242,"99 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8104232,-71.2324219
+P243,"14 St Flavien, Saint-Sauveur, Québec City, Québec, Canada",,46.8154968,-71.2077366
+P244,"57 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.81100523,-71.23183393
+P245,"Bédard et Auguste, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P246,"61¼ Victoria, Saint-Sauveur, Québec City, Québec, Canada",,46.8090672,-71.2336469
+P247,"128-130 Bayard, Saint-Sauveur, Québec City, Québec, Canada",,46.8113732,-71.2399019
+P248,"22 St Joseph, Saint-Sauveur, Québec City, Québec, Canada",,45.88818154,-74.16680691
+P249,"22 St Joseph, Saint-Sauveur, Québec City, Québec, Canada",,45.88818154,-74.16680691
+P250,"37 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P251,"5 Ste Catherine, Saint-Sauveur, Québec City, Québec, Canada",,46.8126952,-71.2358259
+P252,"3 Ste Catherine, Saint-Sauveur, Québec City, Québec, Canada",,46.8126952,-71.2358259
+P253,"55 St Augustin, Saint-Sauveur, Québec City, Québec, Canada",,46.812551,-71.2460921
+P254,"8 Wolfe, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P255,"1 Massue, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P256,"St Michel, Saint-Sauveur, Québec City, Québec, Canada",,45.8786788,-74.185608
+P257,"32 Chenest, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P258,"St Michel, Saint-Sauveur, Québec City, Québec, Canada",,45.8786788,-74.185608
+P259,"St Michel, Saint-Sauveur, Québec City, Québec, Canada",,45.8786788,-74.185608
+P260,"Guyart, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P261,"60 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P262,"64 Massue, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P263,"23 rue Hamel, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P264,"41 rue Hamel, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P265,"22 Jacques-Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.8251812,-71.2344279
+P266,"78 Victoria, Saint-Sauveur, Québec City, Québec, Canada",,46.8090672,-71.2336469
+P267,"29 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7986896,-71.2488526
+P268,"2 Prince de Galles, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P269,"114 Ste Gertrude, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P270,"50 Franklin, Saint-Sauveur, Québec City, Québec, Canada",,46.80949694,-71.23012459
+P271,"221 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8118299,-71.2355923
+P272,"34 St André, Saint-Sauveur, Québec City, Québec, Canada",,46.8169265,-71.2029831
+P273,"4 St Augustin, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P274,"63 Jacques-Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P275,"31 St André, Saint-Sauveur, Québec City, Québec, Canada",,46.8166652,-71.2028159
+P276,"123 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8122254,-71.2433283
+P277,"2 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8116595,-71.2321253
+P278,"6 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8116595,-71.2321253
+P279,"4 St Augustin, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P280,"6 Hermine, Saint-Sauveur, Québec City, Québec, Canada",,46.8116595,-71.2321253
+P281,"107 Sauvageau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P282,"55 Demers, Saint-Sauveur, Québec City, Québec, Canada",,46.8106247,-71.2316186
+P283,"10½ St Félix, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P284,"3 St Louis, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P285,"45 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8088985,-71.2297831
+P286,"2 Bagot, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P287,"8 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8112673,-71.2303077
+P288,"103 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7986896,-71.2488526
+P289,"85 St Luc, Saint-Sauveur, Québec City, Québec, Canada",,46.8125397,-71.2436964
+P290,"103 St Ours, Saint-Sauveur, Québec City, Québec, Canada",,46.7986896,-71.2488526
+P291,"2 Victoria, Saint-Sauveur, Québec City, Québec, Canada",,46.8090672,-71.2336469
+P292,"104 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8087752,-71.2303944
+P293,"28½ Sauvageau, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P294,"44 Victoria, Saint-Sauveur, Québec City, Québec, Canada",,46.8090672,-71.2336469
+P295,"5 Place Sans Bruit, Bijouville, Québec City, Québec, Canada",,46.8130816,-71.2074596
+P296,"8 St Jude, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P297,"407 St Valier, Saint-Sauveur, Québec City, Québec, Canada",,46.8116867,-71.2391758
+P298,"16 Ste Elizabeth, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P299,"17 St Bonaventure, Saint-Sauveur, Québec City, Québec, Canada",,46.808689,-71.24469
+P300,"25 Falardeau, Saint-Sauveur, Québec City, Québec, Canada",,46.8141462,-71.2377619
+P301,"23 Sullivan, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P302,"50 Franklin, Saint-Sauveur, Québec City, Québec, Canada",,46.80949694,-71.23012459
+P303,"39 St George, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P304,"42 Demers, Saint-Sauveur, Québec City, Québec, Canada",,46.8108447,-71.2316669
+P305,"55 Arago, Saint-Sauveur, Québec City, Québec, Canada",,46.8087988,-71.2298982
+P306,"4 Signaï, Saint-Sauveur, Québec City, Québec, Canada",,46.8097702,-71.2315559
+P307,"8 Signaï, Saint-Sauveur, Québec City, Québec, Canada",,46.8097702,-71.2315559
+P308,"8 Signaï, Saint-Sauveur, Québec City, Québec, Canada",,46.8097702,-71.2315559
+P309,"23 Napoléon, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P310,"10 Jacques-Cartier, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P311,"59 Signaï, Saint-Sauveur, Québec City, Québec, Canada",,46.8097702,-71.2315559
+P312,"Guyart, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P313,"Guyart, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P314,"Guyart, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P315,"80 Massue, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P316,"5 Ste Ursule, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P317,"9 Ste Ursule, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P318,"67 Colomb, Saint-Sauveur, Québec City, Québec, Canada",,46.810494,-71.2293292
+P319,"88 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.8151687,-71.235181
+P320,"23 Bédard, Saint-Sauveur, Québec City, Québec, Canada",,46.8130429,-71.2369946
+P321,"25 Bédard, Saint-Sauveur, Québec City, Québec, Canada",,46.8130429,-71.2369946
+P322,"O’Connell, Saint-Sauveur, Québec City, Québec, Canada",,46.8068992,-71.2440352
+P323,"Avenue Renaud, Saint-Sauveur, Québec City, Québec, Canada",,46.81287,-71.2404731
+P324,"100 Parent, Saint-Sauveur, Québec City, Québec, Canada",,46.8148892,-71.2355358
