@@ -58,7 +58,7 @@ I then asked it to extract the D entries:
 
 *Figure 4. ChatGPT's extraction of the same five entries.*
 
-Seeing that the extraction well, I asked it to extract the remaining from page 213
+Seeing that the extraction well, I asked it to extract the remaining from page 213:
 
 > *Extract all the D entries visible on page 213, starting below the bold D. Return a CSV with these columns: name, occupation, address, second_address, and notes. Use one row per entry and keep wrapped lines together. Copy spelling, abbreviations, punctuation, and address ranges as they appear on the page. Leave missing fields blank and flag anything unclear in notes.*
 
