@@ -251,7 +251,7 @@ The map has many overlapping points, which makes it hard to see how many people 
 
 ## Comparing the Three Versions
 
-Since I had geocoded data from three different attempts, I decided to map them together to see how much the results depended on the method I used. The map below shows the same 324 entries geocoded three ways:
+Since I had geocoded data from three different attempts, I decided to map them together to see how much the results differed based on the method used. The map below shows the same 324 entries geocoded three ways:
 
 - **InstaMaps:** the InstaMaps extension, using the detailed addresses ChatGPT created
 - **ChatGPT:** ChatGPT's reviewed locations, after I asked it to research the historical streets
