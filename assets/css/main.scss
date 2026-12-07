@@ -10,3 +10,11 @@
   margin: 0;
   border: 2px solid #3874cb;
 }
+
+
+
+.site-title::before {
+  content: "★";
+  margin-right: 0.35em;
+  color: #3874cb;
+}
