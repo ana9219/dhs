@@ -24,7 +24,7 @@ For this assignment, I worked with the [Quebec City Pocket Directory (1890–91)
 
 When I reached the D listings of my choice, I remembered seeing another set of D entries earlier in the volume. After reading more carefully, I realized that the directory contained two separate lists: one for Québec City and another for Saint-Sauveur. I chose to work on Saint-Sauveur, which had been a separate village until Québec City annexed it in 1889, just before the directory was printed. The listings appeared on pages 213–218 of the PDF and contained 324 entries. 
 
-![Page 213 of the Quebec City Pocket Directory]({{ '/assets/images/page213.png' | relative_url }}){: .image-popup style="width: 40%; display: block; margin: 0 auto;"}
+[![Page 213 of the Quebec City Pocket Directory]({{ '/assets/images/page213.png' | relative_url }}){: style="width: 40%; display: block; margin: 0 auto;"}]({{ '/assets/images/page213.png' | relative_url }})
 
 *Figure 1. Page 213, the start of the D entries for Saint-Sauveur.*
 
@@ -40,7 +40,8 @@ I started with ChatGPT (ChatGPT-6.2 Sol Medium). I uploaded a screenshot of page
 
 > *This is a page from the Quebec City Pocket Directory, from the Saint-Sauveur section, 1890-91. Can you tell me what you see and how the entries seem to be organized? Walk me through three entries and show me their structure. Tell me what information seems to repeat, what changes from entry to entry, and what you're unsure about. Just describe the page.*
 
-![ChatGPT's description of page 213]({{ '/assets/images/AI_response_1.png' | relative_url }}){: .image-popup}
+[![ChatGPT's description of page 213]({{ '/assets/images/AI_response_1.png' | relative_url }})]({{ '/assets/images/AI_response_1.png' | relative_url }})
+
 *Figure 2. ChatGPT's description of page 213.*
 
 I then asked it to extract the D entries:
@@ -49,13 +50,16 @@ I then asked it to extract the D entries:
 
 > *Extract all the D entries visible on this page, starting below the bold D. Return a CSV with these columns: name, occupation, address, second_address, and notes. Use one row per entry and keep wrapped lines together. Copy spelling, abbreviations, punctuation, and address ranges as they appear on the page. Leave missing fields blank and flag anything unclear in notes.*
 
-![The first five D entries as printed]({{ '/assets/images/First_five.png' | relative_url }}){: .image-popup}
+[![The first five D entries as printed]({{ '/assets/images/First_five.png' | relative_url }})]({{ '/assets/images/First_five.png' | relative_url }})
+
 *Figure 3. The first five D entries as printed on page 213.*
 
-![ChatGPT's reading of the first five entries]({{ '/assets/images/AI_response_2.png' | relative_url }}){: .image-popup}
+[![ChatGPT's extraction of the first five entries]({{ '/assets/images/AI_response_2.png' | relative_url }})]({{ '/assets/images/AI_response_2.png' | relative_url }})
+
 *Figure 4. ChatGPT's extraction of the same five entries.*
 
-![ChatGPT's CSV of page 213]({{ '/assets/images/sample_data.png' | relative_url }}){: .image-popup}
+[![ChatGPT's CSV of page 213]({{ '/assets/images/sample_data.png' | relative_url }})]({{ '/assets/images/sample_data.png' | relative_url }})
+
 *Figure 5. Part of ChatGPT's CSV for page 213.*
 
 The extraction went well, but geocoding did not. The ezGeocode extension in Google Sheets didn't work, and InstaMaps found only 125 of 324 addresses. After I added more detail to the addresses (*4 rue Hamel, Saint-Sauveur, Québec City, Québec, Canada*), InstaMaps reported 323 found. This was misleading: 6 entries were placed in the town of Saint-Sauveur in the Laurentians, and 136 entries with completely different addresses shared the same coordinates. The geocoder most likely could not find them and dropped them all on one default point. To fix this, I asked ChatGPT to research the streets:
@@ -148,7 +152,8 @@ The refined prompt worked better. On the same page, it caught a misprint the fir
 
 To check whether Claude was extracting the data accurately, I compared the first two and last two entries on page 213 against the PDF. They matched the spreadsheet, so I continued extracting pages 214-218 in the same way.
 
-![Extracted entries in the spreadsheet]({{ '/assets/images/spreadsheet.png' | relative_url }}){: .image-popup}
+[![Claude's extraction of page 213]({{ '/assets/images/spreadsheet.png' | relative_url }})]({{ '/assets/images/spreadsheet.png' | relative_url }})
+
 *Figure 6. Entries from page 213 extracted with the final parsing prompt.*
 
 Along the way, I made two changes. I added a **page** column, and Claude added an **industry** category, because jobs like *machiniste* (machinist), *forgeron* (blacksmith), and *manufacture de potasse* (potash manufacturer) didn't fit any existing category. Later pages also introduced new cases, which Claude handled as follows:
@@ -231,7 +236,8 @@ Looking at the map, I can see that most of the points lie within Saint-Sauveur. 
 
 The dominant occupations are leather and shoe workers and labourers. Most occupations do not form clusters, except for leather and shoe workers.
 
-![Leather and shoe workers on the map]({{ '/assets/images/clusters.png' | relative_url }}){: .image-popup}
+[![Leather and shoe workers on the map]({{ '/assets/images/clusters.png' | relative_url }})]({{ '/assets/images/clusters.png' | relative_url }})
+
 *Figure 8. Leather and shoe workers only. The circles mark the two main clusters.*
 
 From this map, I learned that Saint-Sauveur was a working-class neighbourhood, where most people worked as shoemakers, labourers, and builders. People with different jobs lived side by side on the same streets, and merchants and clerks were mostly found living near the main roads, like boulevard Langelier and rue Saint-Vallier.
