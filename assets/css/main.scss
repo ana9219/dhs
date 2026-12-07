@@ -11,6 +11,65 @@
   border: 2px solid #3874cb;
 }
 
+/* Contents box – clean side-line style */
+.toc {
+  border: none;
+  box-shadow: none;
+  background: transparent;
+}
+
+.toc .nav__title {
+  background: transparent;
+  color: inherit;
+  padding: 0 0 0.5em 0;
+  font-size: 1em;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.toc .nav__title i {
+  display: none;
+}
+
+.toc .nav__title::after {
+  content: "▾";
+}
+
+.toc.closed .nav__title::after {
+  content: "▸";
+}
+
+.toc.closed .toc__menu {
+  display: none;
+}
+
+.toc__menu {
+  border-left: 2px solid #e3e8ee;
+}
+
+.toc__menu a {
+  border-bottom: none !important;
+  padding: 0.3em 0.9em;
+  font-weight: normal;
+  color: inherit;
+}
+
+.toc__menu li ul > li a {
+  padding-left: 1.8em;
+}
+
+.toc .active a {
+  background: transparent;
+  color: inherit;
+}
+
+.toc .toc__menu li.active > a {
+  color: #3874cb;
+  font-weight: 600;
+  border-left: 2px solid #3874cb;
+  margin-left: -2px;
+}
 
 
 .site-title::before {
