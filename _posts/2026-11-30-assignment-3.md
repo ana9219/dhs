@@ -66,7 +66,7 @@ Seeing that the extraction well, I asked it to extract the remaining from page 2
 
 *Figure 5. Part of ChatGPT's CSV for page 213.*
 
-The extraction went well, but geocoding did not. The ezGeocode extension in Google Sheets didn't work, and InstaMaps found only 125 of 324 addresses. After I added more detail to the addresses (*4 rue Hamel, Saint-Sauveur, Québec City, Québec, Canada*), InstaMaps reported 323 found. This was misleading: 6 entries were placed in the town of Saint-Sauveur in the Laurentians, and 136 entries with completely different addresses shared the same coordinates. The geocoder most likely could not find them and dropped them all on one default point. To fix this, I asked ChatGPT to research the streets:
+I then repeated the extraction for the remaining pages. The extraction went well, but geocoding did not. The ezGeocode extension in Google Sheets didn't work, and InstaMaps found only 125 of 324 addresses. After I added more detail to the addresses (*4 rue Hamel, Saint-Sauveur, Québec City, Québec, Canada*), InstaMaps reported 323 found. This was misleading: 6 entries were placed in the town of Saint-Sauveur in the Laurentians, and 136 entries with completely different addresses shared the same coordinates. The geocoder most likely could not find them and dropped them all on one default point. To fix this, I asked ChatGPT to research the streets:
 
 **Prompt 3 - Researching the streets (ChatGPT)**
 
