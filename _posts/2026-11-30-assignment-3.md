@@ -25,6 +25,7 @@ For this assignment, I worked with the [Quebec City Pocket Directory (1890–91)
 When I reached the D listings of my choice, I remembered seeing another set of D entries earlier in the volume. After reading more carefully, I realized that the directory contained two separate lists: one for Québec City and another for Saint-Sauveur. I chose to work on Saint-Sauveur, which had been a separate village until Québec City annexed it in 1889, just before the directory was printed. The listings appeared on pages 213–218 of the PDF and contained 324 entries. 
 
 ![Page 213 of the Quebec City Pocket Directory]({{ '/assets/images/page213.png' | relative_url }}){: .image-popup}
+
 *Figure 1. Page 213, the start of the D entries for Saint-Sauveur.*
 
 ### Ethics
@@ -297,6 +298,7 @@ All the files from this project are available below. Names in the dataset have b
 - InstaMaps (Google Sheets extension), used for geocoding.
 - Nominatim / OpenStreetMap, accessed through R (Posit Cloud), used for geocoding.
 - Mapbox, base map.
+
 
 
 ★ Ready for grading ★
