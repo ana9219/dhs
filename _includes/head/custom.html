@@ -34,11 +34,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 <script>
-document.addEventListener("DOMContentLoaded", function () {
-  var toc = document.querySelector(".toc");
-  if (!toc) return;
-  toc.querySelector(".nav__title").addEventListener("click", function () {
-    toc.classList.toggle("closed");
-  });
+document.addEventListener("click", function (e) {
+  var title = e.target.closest(".toc .nav__title");
+  if (!title) return;
+  title.closest(".toc").classList.toggle("closed");
 });
 </script>
