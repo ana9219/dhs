@@ -32,3 +32,13 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var toc = document.querySelector(".toc");
+  if (!toc) return;
+  toc.querySelector(".nav__title").addEventListener("click", function () {
+    toc.classList.toggle("closed");
+  });
+});
+</script>
