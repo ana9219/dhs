@@ -238,7 +238,7 @@ The map shows where people with different occupations lived in Saint-Sauveur. I 
 
 Looking at the map, I can see that most of the points lie within Saint-Sauveur. About four points lie a bit further away (one in Vanier and three in Limoilou), but these points are stacked and represent 20 people: 10 on the single point in Vanier and 10 on the three points in Limoilou. I am not sure whether Saint-Sauveur was considered a larger district in the 1890s than it is now, or whether this is an error from the geocoding.
 
-The dominant occupations are leather and shoe workers and labourers. Most occupations do not form clusters, except for leather and shoe workers.
+The dominant occupations are leather and shoe workers and labourers. Most occupations do not form clusters, except for leather and shoe workers which can be seen in the image below.
 
 [![Leather and shoe workers on the map]({{ '/assets/images/clusters.png' | relative_url }})]({{ '/assets/images/clusters.png' | relative_url }})
 
