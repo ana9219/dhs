@@ -242,9 +242,9 @@ The map has many overlapping points, which makes it hard to see how many people 
 
 Since I had geocoded data from three different attempts, I decided to map them together to see how much the results depended on the method I used. The map below shows the same 324 entries geocoded three ways:
 
-- **instamaps:** the InstaMaps extension, using the detailed addresses ChatGPT created
-- **chatgpt:** ChatGPT's reviewed locations, after I asked it to research the historical streets
-- **claude:** Claude's street research, geocoded in R with Nominatim
+- **InstaMaps:** the InstaMaps extension, using the detailed addresses ChatGPT created
+- **ChatGPT:** ChatGPT's reviewed locations, after I asked it to research the historical streets
+- **Claude:** Claude's street research, geocoded in R with Nominatim
 
 <iframe src="{{ '/assets/maps/quebec_1890_D_comparison_map.html' | relative_url }}" width="100%" height="600" style="border:1px solid #ddd; border-radius:8px;" title="Comparison of three geocoding versions"></iframe>
 
