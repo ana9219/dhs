@@ -34,7 +34,7 @@ One thing that stood out in our reading was La Soufrière, the active volcano on
 - **1812 and 1902:** Violent eruptions. The 1902 eruption caused major damage and killed around 1,600 people.
 - **1971–1972:** A series of mild eruptions, with no reported damage.
 - **1979:** Nearby communities were evacuated. Nobody died, but farmland was badly damaged.
-- **2020–2021:** After months of slower activity, [explosive eruptions took place from 9 to 22 April 2021](https://www.nature.com/articles/s41467-022-31901-4.pdf). [More than 20,000 people had to leave their homes](https://www.middlebury.edu/college/media/13711).
+- **2020–2021:** After months of slower activity, explosive eruptions took place from 9 to 22 April 2021. More than 20,000 people had to leave their homes [BBC](https://www.bbc.com/news/world-latin-america-56707956).
 
 This made us wonder why people still live near the volcano, and how close their homes are to it.
 
