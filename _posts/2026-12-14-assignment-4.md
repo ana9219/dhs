@@ -11,7 +11,7 @@ toc_label: "Contents"
 toc_sticky: true
 header:
   teaser: /assets/images/stvincent.png
-  overlay_image: /assets/images/qc.jpg
+  overlay_image: /assets/images/stvincent.png
   overlay_filter: 0.5
 ---
 
