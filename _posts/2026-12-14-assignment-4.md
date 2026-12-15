@@ -66,12 +66,8 @@ There are more bays and coves than settlements, which shows how much the sea dom
 
 Next, we wanted to see the places on a map. The GeoNames file is a TXT file, so we first converted it to CSV using Google Sheets. When we uploaded it to kepler.gl, it showed 690 rows instead of 691. The file has no header, so Kepler had used the first place as the column names. We added the column names ourselves and uploaded it again.
 
-![Satellite map with dots around the coast of Saint Vincent and in small clusters through the Grenadines]({{ "/assets/images/kepler1.png" | relative_url }})
-*Figure 3. Our first map in kepler.gl, coloured by parish.*
-
-
-<iframe src="{{ "/assets/maps/kepler-slider.html" | relative_url }}" width="100%" height="900" style="border:0" title="Slider comparing two maps of Saint Vincent and the Grenadines, one coloured by parish and one by type of feature"></iframe>
-*Figure 3. Drag the slider to compare our two kepler.gl maps. Left: coloured by parish. Right: coloured by type of feature. Data from GeoNames.*
+<iframe src="{{ "/assets/maps/keplervc.html" | relative_url }}" width="100%" height="700" style="border:0" title="Interactive kepler.gl map of Saint Vincent and the Grenadines, comparing places coloured by parish and by type of feature"></iframe>
+*Figure 3. Our interactive kepler.gl map. Drag the line to compare. Left: coloured by parish. Right: coloured by type of feature. Data from GeoNames.*
 
 We first coloured the map by parish. It showed that places on the main island are mostly around the edge, with far fewer in the mountainous middle, while the Grenadines appear as a chain of small clusters to the south. However, we could not tell a village from a bay. Colouring by parish also hid many places in the Grenadines, because they have no parish in the file.
 
