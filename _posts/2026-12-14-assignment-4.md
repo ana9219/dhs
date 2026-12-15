@@ -21,7 +21,7 @@ header:
 
 To choose our country, we knew we wanted to work on a country in the Caribbean. After some research, we initially settled on Grenada. But when we looked at it on Google Maps, we noticed other countries nearby that we knew nothing about. We chose Saint Vincent and the Grenadines because it looked interesting and was completely new to us.
 
-Before forming our question, we did some background reading, mainly in [Britannica](https://www.britannica.com/place/Saint-Vincent-and-the-Grenadines/Independence). Here is what we found:
+Before forming our question, we did some background reading, mainly in [Britannica](https://www.britannica.com/place/Saint-Vincent-and-the-Grenadines). Here is what we found:
 
 - It is a multi-island country made up of the main island, Saint Vincent, and the northern Grenadines, including Bequia, Mustique and Union Island.
 - The islands were originally inhabited by Arawak and Carib peoples.
