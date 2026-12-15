@@ -27,7 +27,7 @@ Before forming our question, we did some background reading, mainly in [Britanni
 - The islands were originally inhabited by Arawak and Carib peoples.
 - The French and British fought over the islands for a long time. Britain eventually gained control, and the economy was built on plantations where enslaved Africans were forced to produce sugar, cotton and coffee.
 - The country gained independence from Britain in 1979 and is a member of the Commonwealth.
-- Today, the economy relies on agriculture and tourism
+- Today, the economy relies on agriculture and tourism.
 
 One thing that stood out in our reading was La Soufrière, the active volcano on the main island of Saint Vincent. It has erupted several times ([Britannica](https://www.britannica.com/place/Soufriere-volcano-Saint-Vincent)):
 
@@ -66,7 +66,7 @@ There are more bays and coves than settlements, which shows how much the sea dom
 
 Next, we wanted to see the places on a map. The GeoNames file is a TXT file, so we first converted it to CSV using Google Sheets. When we uploaded it to kepler.gl, it showed 690 rows instead of 691. The file has no header, so Kepler had used the first place as the column names. We added the column names ourselves and uploaded it again.
 
-<iframe src="{{ "/assets/maps/keplervc.html" | relative_url }}" width="100%" height="700" style="border:0" title="Interactive kepler.gl map of Saint Vincent and the Grenadines, comparing places coloured by parish and by type of feature"></iframe>
+<iframe src="{{ "/assets/maps/keplervc.html" | relative_url }}?v=2" width="100%" height="700" style="border:0" title="Interactive kepler.gl map of Saint Vincent and the Grenadines, comparing places coloured by parish and by type of feature"></iframe>
 *Figure 3. Our interactive kepler.gl map. Drag the line to compare. Left: coloured by parish. Right: coloured by type of feature. Data from GeoNames.*
 
 We first coloured the map by parish. It showed that places on the main island are mostly around the edge, with far fewer in the mountainous middle, while the Grenadines appear as a chain of small clusters to the south. However, we could not tell a village from a bay. Colouring by parish also hid many places in the Grenadines, because they have no parish in the file.
