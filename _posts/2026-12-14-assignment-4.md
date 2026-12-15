@@ -69,14 +69,16 @@ Next, we wanted to see the places on a map. The GeoNames file is a TXT file, so 
 ![Satellite map with dots around the coast of Saint Vincent and in small clusters through the Grenadines]({{ "/assets/images/kepler1.png" | relative_url }})
 *Figure 3. Our first map in kepler.gl, coloured by parish.*
 
-Our first map showed that places on the main island are mostly around the edge, with far fewer in the mountainous middle. The Grenadines appear as a chain of small clusters to the south. However, the colours showed the parish each place belongs to, not what kind of place it is, so we could not tell a village from a bay. We changed the colours to show the type of feature instead.
 
-![Satellite map of Saint Vincent and the Grenadines with dots coloured by type of feature]({{ "/assets/images/kepler2.png" | relative_url }})
-*Figure 4. The same map, coloured by type of feature. Orange dots are settlements and red dots are water features.*
+<iframe src="{{ "/assets/maps/kepler-slider.html" | relative_url }}" width="100%" height="900" style="border:0" title="Slider comparing two maps of Saint Vincent and the Grenadines, one coloured by parish and one by type of feature"></iframe>
+*Figure 3. Drag the slider to compare our two kepler.gl maps. Left: coloured by parish. Right: coloured by type of feature. Data from GeoNames.*
 
-This version was much more useful. On the main island, settlements follow the coast, but many are also further inland. In the Grenadines, most of the dots are water and land features, and the few settlements are on small islands, so they are never far from the sea. We also noticed a yellow dot alone in the mountains. When we checked the data, it was two hotels with the same coordinates, which are almost certainly wrong.
+We first coloured the map by parish. It showed that places on the main island are mostly around the edge, with far fewer in the mountainous middle, while the Grenadines appear as a chain of small clusters to the south. However, we could not tell a village from a bay. Colouring by parish also hid many places in the Grenadines, because they have no parish in the file.
 
-The map still had problems. The dark red and purple dots are hard to see against the dark sea, there is no legend in the image, and it shows every type of feature at once. It gave us an idea of the pattern, but it could not tell us how far each settlement is from the sea. This is what we wanted our own map to do.
+We then changed the colours to show the type of feature, and the missing places appeared. On the main island, settlements follow the coast, but many are also further inland. In the Grenadines, most of the dots are water and land features, and the few settlements are on small islands, so they are never far from the sea. We also noticed a yellow dot alone in the mountains. When we checked the data, it was two hotels with the same coordinates, which are almost certainly wrong.
+
+The map still had problems. The dark red and purple dots are hard to see against the dark sea, and it shows every type of feature at once. It gave us an idea of the pattern, but it could not tell us how far each settlement is from the sea. This is what we wanted our own map to do.
+
 
 ### What surprised us
 
@@ -89,3 +91,20 @@ We ruled out two ideas. Agriculture is important to the economy, but no places i
 Claude suggested three topics: the volcano, water, and the differences between the main island and the Grenadines. We chose the differences because they had surprised us the most. We then asked Claude for ways to narrow this down, and decided to focus on the sea. Our question became:
 
 > **Do people in the Grenadines live closer to the sea than people on the main island?**
+
+## 3. Making our maps
+
+### Map 1: Where are the villages and the bays?
+
+We wanted to start simple, with only the two features in our question.
+
+**Prompt 1 - First map (Claude)**
+
+```
+Using this GeoNames file, make an interactive map of Saint Vincent and the Grenadines with 2 layers: settlements, and bays and coves. Use a free satellite base map and add a legend. Make it one self-contained HTML file.
+```
+
+<iframe src="{{ "/assets/maps/map1-settlements-bays.html" | relative_url }}" width="100%" height="600" style="border:0" title="Map of settlements and bays in Saint Vincent and the Grenadines"></iframe>
+*Figure 4. Our first map, with 165 settlements in orange and 180 bays and coves in blue.*
+
+This was already clearer than our Kepler map because it only shows what we need. In the Grenadines, the orange and blue dots are almost on top of each other. On the main island, some orange dots are far from any blue one. However, we still had to guess the distances by eye, and where there are many dots, they cover each other. We wanted the map to show the distance itself.
