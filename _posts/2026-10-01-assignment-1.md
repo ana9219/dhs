@@ -11,8 +11,8 @@ toc: true
 toc_label: "Contents"
 toc_sticky: true
 header:
-  teaser: /assets/images/qc.jpg
-  overlay_image: /assets/images/qc.jpg
+  teaser: /assets/images/greece-banner.jpg
+  overlay_image: /assets/images/greece-banner.jpg
   overlay_filter: 0.5
 ---
 
