@@ -1,4 +1,3 @@
-
 ---
 layout: single
 title: "Assignment 1"
@@ -15,7 +14,6 @@ header:
   overlay_image: /assets/images/greece-banner.jpg
   overlay_filter: 0.5
 ---
-
 
 # Introduction
 
