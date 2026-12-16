@@ -180,13 +180,19 @@ A few dots did not fit this pattern. The one that caught our attention was Falls
 
 Rosehall is another interesting point. It is a real village, and [Wikipedia](https://en.wikipedia.org/wiki/Rose_Hall,_Saint_Vincent_and_the_Grenadines) describes it as the highest settlement in the country, at 1,142 feet (about 348 metres). Our data gives almost the same height, 341 metres. But five other settlements in the file are higher, including Hollow Acres at 509 metres. None of those five has a population number, while Rosehall has 954 people. They could be very small, or no longer lived in, but the data does not tell us.
 
-Six settlements are also missing from the chart because the file has no elevation for them.
-
 ## 4.  Map design
 
-To make the maps, we shared the assignment with Claude and told it that we wanted to make the most of what AI can do with maps. We kept our prompts simple and did not give it specific design instructions, because we were worried that too many details would limit what it suggested. This meant that many of the design choices were Claude's, not ours, but we were happy with the results. It darkened the satellite background so the lines and dots stand out, and made the longest lines thicker and brighter. In Map 4, it gave the two island groups different shapes as well as colours, so readers do not have to rely on colour alone. It also added a search box, which makes it a lot easier to find a specific village.
+To make the maps, we shared the assignment with Claude and told it that we wanted to make the most of what AI can do with maps. Our prompts said what we wanted each map to show and do. We did not give instructions about the style, such as the colours, the size of the dots or how the legend should look, because we were worried that too many details would limit what it suggested. In other words, we decided what each map was for, and Claude decided how it looked.
 
-This worked well for how the maps look, but not always for what they show. Muehlenhaus writes that prompting literacy is about learning to "express design intent precisely enough that it can be delegated" (25). Map 2 showed us what happens when the intent is not precise enough. We asked for a line to the nearest bay, and that is exactly what we got, but what we really wanted to know was the distance to the sea. The map did what we said, not what we meant.
+- **Kepler map:** We asked for a slider to compare the two versions. We only gave the main idea, and Claude designed the line and the labels around it.
+- **Map 1:** We asked for "a free satellite base map" and "a legend". Claude chose orange for settlements and blue for bays and coves, and decided what the legend would look like.
+- **Map 2:** We asked it to "show the distance when I click on it" and "make the long lines stand out", but we did not say how. Claude darkened the satellite background and made the longest lines thicker and brighter.
+- **Map 3:** We asked to "switch between the old and new version". Claude added two buttons at the top, and a small table that updates when you switch.
+- **Map 4:** We asked for elevation to be shown next to the map. Claude chose a chart, and also added things we had not asked for: different shapes for the two island groups, so readers do not have to rely on colour alone, and a search box to find a village by name.
+
+These choices worked well for how the maps look, but not always for what they show. Muehlenhaus writes that prompting literacy is about learning to "express design intent precisely enough that it can be delegated" (25). Map 2 showed us how hard that can be when the intent is not precise enough. We asked for a line to the nearest bay or cove, and that is exactly what we got. But what we really wanted to know was the distance to the sea. The map did what we said, not what we meant.
+
+Our prompt was clear, but it was asking for the wrong thing. A bay is only one part of the coast, so towns like Georgetown, which is right next to the sea, looked far away from it. In Prompt 3, we asked for points, beaches, harbours and river mouths as well, and the map finally showed what we meant from the start.
 
 ## 5. Reflection
 
