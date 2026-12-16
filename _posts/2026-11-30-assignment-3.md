@@ -3,6 +3,7 @@ layout: single
 title: "Assignment 3"
 excerpt: "By Alyaa Alzahmi"
 tagline: "Mapping Saint-Sauveur in the 1890-91 Quebec City Pocket Directory with LLMs"
+date: 2026-11-30
 show_date: true
 read_time: true
 toc: true
