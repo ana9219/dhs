@@ -684,7 +684,7 @@ const cls=k=>C.find(c=>k<c[0]);
 const map=L.map('map',{zoomSnap:.25});map.attributionControl.setPrefix(false);map.createPane('dots').style.zIndex=450;
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:17,attribution:'Esri, Maxar, Earthstar Geographics | GeoNames'}).addTo(map);
 const fmt=k=>k<1?Math.round(k*1000)+' m':k.toFixed(1)+' km';
-const lines=L.featureGroup().addTo(map),dots=L.featureGroup().addTo(map),seen=new Set();
+const lines=L.featureGroup().addTo(map),dots=L.featureGroup().addTo(map),seen=new Set(),K={};
 T.slice().sort((a,b)=>a[6]-b[6]).forEach(t=>{
  const c=cls(t[6]),ll=[[t[1],t[2]],[t[4],t[5]]];
  const e=document.createElement('div'),b=document.createElement('b');b.textContent=t[0];e.append(b,document.createElement('br'),fmt(t[6])+' from '+t[3]);
@@ -693,13 +693,14 @@ T.slice().sort((a,b)=>a[6]-b[6]).forEach(t=>{
  const hit=L.polyline(ll,{color:'#fff',weight:16,opacity:0}).addTo(lines);
  const dot=L.circleMarker(ll[0],{pane:'dots',radius:5,color:'#0b1a2a',weight:1,fillColor:c[1],fillOpacity:1}).addTo(dots);
  const k=t[4]+','+t[5];if(!seen.has(k)){seen.add(k);L.circleMarker(ll[1],{pane:'dots',radius:2.5,color:'#fff',weight:1,fillColor:'#0b1a2a',fillOpacity:1,interactive:false}).addTo(dots)}
+ K[t[0]]=[dot,ll];
  [hit,dot].forEach(x=>{x.bindPopup(e);x.on('popupopen',()=>vis.setStyle({color:'#fff',weight:c[2]+3}));x.on('popupclose',()=>vis.setStyle({color:c[1],weight:c[2]}))});
 });
 const bd=f=>L.latLngBounds(T.filter(f).flatMap(t=>[[t[1],t[2]],[t[4],t[5]]])),small=()=>map.getSize().x<600;
 const go=(f,a)=>map.fitBounds(bd(f),{paddingTopLeft:small()?[20,105]:[25,25],paddingBottomRight:[25,small()?45:25],animate:a});
 const V={'All islands':()=>1,'Main island':t=>!t[7],'Grenadines':t=>t[7]};
 const i=L.control({position:'topright'});i.onAdd=()=>{const d=L.DomUtil.create('div','box');d.innerHTML='<h1>Threads to the Sea</h1><p>Each line joins a settlement to its nearest named bay or cove. Click one to see the distance.</p>';
- for(const n in V){const b=document.createElement('button');b.textContent=n;b.onclick=()=>go(V[n],true);d.append(b)}L.DomEvent.disableClickPropagation(d);return d};i.addTo(map);
+ for(const n in V){const b=document.createElement('button');b.textContent=n;b.onclick=()=>go(V[n],true);d.append(b)}const q=document.createElement('button');q.textContent='Find Georgetown';q.onclick=()=>{const[k,l]=K.Georgetown;map.fitBounds(L.latLngBounds(l),{paddingTopLeft:[60,small()?190:130],paddingBottomRight:[60,60],maxZoom:13,animate:false});k.openPopup()};d.append(q);L.DomEvent.disableClickPropagation(d);return d};i.addTo(map);
 const g=L.control({position:'bottomleft'});g.onAdd=()=>{const d=L.DomUtil.create('div','box');d.innerHTML=C.map(c=>`<svg width="26" height="8" aria-hidden="true"><line x1="0" y1="4" x2="26" y2="4" stroke="${c[1]}" stroke-width="${c[2]}"/></svg>${c[3]}`).join('<br>');return d};g.addTo(map);
 L.control.scale({imperial:false,position:'bottomright'}).addTo(map);
 go(V['All islands'],false);

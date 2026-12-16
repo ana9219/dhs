@@ -21,7 +21,7 @@ header:
 
 To choose our country, we knew we wanted to work on a country in the Caribbean. After some research, we initially settled on Grenada. But when we looked at it on Google Maps, we noticed other countries nearby that we knew nothing about. We chose Saint Vincent and the Grenadines because it looked interesting and was completely new to us.
 
-Before forming our question, we did some background reading, mainly in [Britannica](https://www.britannica.com/place/Saint-Vincent-and-the-Grenadines). Here is what we found:
+Before forming our question, we did some research about the country, mainly in [Britannica](https://www.britannica.com/place/Saint-Vincent-and-the-Grenadines). Here is what we found:
 
 - It is a multi-island country made up of the main island, Saint Vincent, and the northern Grenadines, including Bequia, Mustique and Union Island.
 - The islands were originally inhabited by Arawak and Carib peoples.
@@ -34,7 +34,7 @@ One thing that stood out in our reading was La Soufrière, the active volcano on
 - **1812 and 1902:** Violent eruptions. The 1902 eruption caused major damage and killed around 1,600 people.
 - **1971–1972:** A series of mild eruptions, with no reported damage.
 - **1979:** Nearby communities were evacuated. Nobody died, but farmland was badly damaged.
-- **2020–2021:** After months of slower activity, explosive eruptions took place from 9 to 22 April 2021. More than 20,000 people had to leave their homes [BBC](https://www.bbc.com/news/world-latin-america-56707956).
+- **2020–2021:** Eruptions took place from 9 to 22 April 2021. More than 20,000 people had to evacuate their homes [BBC](https://www.bbc.com/news/world-latin-america-56707956).
 
 This made us wonder why people still live near the volcano, and how close their homes are to it.
 
@@ -67,18 +67,15 @@ There are more bays and coves than settlements, which shows how much the sea dom
 Next, we wanted to see the places on a map. The GeoNames file is a TXT file, so we first converted it to CSV using Google Sheets. When we uploaded it to kepler.gl, it showed 690 rows instead of 691. The file has no header, so Kepler had used the first place as the column names. We added the column names ourselves and uploaded it again.
 
 <iframe src="{{ "/assets/maps/keplervc.html" | relative_url }}?v=2" width="100%" height="700" style="border:0" title="Interactive kepler.gl map of Saint Vincent and the Grenadines, comparing places coloured by parish and by type of feature"></iframe>
-*Figure 3. Our interactive kepler.gl map. Drag the line to compare. Left: coloured by parish. Right: coloured by type of feature. Data from GeoNames.*
+*Figure 3. Our interactive kepler.gl map. Drag the line to compare. Left: coloured by parish (`admin1`). Right: coloured by type of feature (`feature_class`). Data from GeoNames.*
 
-We first coloured the map by parish. It showed that places on the main island are mostly around the edge, with far fewer in the mountainous middle, while the Grenadines appear as a chain of small clusters to the south. However, we could not tell a village from a bay. Colouring by parish also hid many places in the Grenadines, because they have no parish in the file.
+The left side of the map is coloured by `admin1`, a column in the GeoNames file that stands for "first-level administrative division". This means the largest regions a country is divided into, like the emirates in the UAE. In Saint Vincent and the Grenadines, these regions are called parishes, and there are six: five on the main island and one for the Grenadines. The right side is coloured by `feature_class`, the column that says what type of place each one is, such as a settlement, a water feature or a hill.
 
-We then changed the colours to show the type of feature, and the missing places appeared. On the main island, settlements follow the coast, but many are also further inland. In the Grenadines, most of the dots are water and land features, and the few settlements are on small islands, so they are never far from the sea. We also noticed a yellow dot alone in the mountains. When we checked the data, it was two hotels with the same coordinates, which are almost certainly wrong.
-
-The map still had problems. The dark red and purple dots are hard to see against the dark sea, and it shows every type of feature at once. It gave us an idea of the pattern, but it could not tell us how far each settlement is from the sea. This is what we wanted our own map to do.
-
+When we dragged the line across the map, the first thing we noticed was that the type of feature side had many more dots, even though both sides use the same file. We checked the data to find out why. Every place has a `feature_class`, so every dot gets a colour. But 306 of the 691 places have nothing written in the `admin1` column, so Kepler had no value to colour them with and they did not appear. 
 
 ### What surprised us
 
-What surprised us most was how different the main island is from the Grenadines. Each has a similar number of places, about 350 and 330, but they are very different kinds of places. The main island has 142 settlements and all 47 rivers and streams. The Grenadines have only 23 settlements and no rivers listed, but 123 of the 180 bays and coves.
+What surprised us most was how different the main island, St Vincent, is from the Grenadines. Each has a similar number of places, about 350 and 330, but they are very different kinds of places. The main island has 142 settlements and all 47 rivers and streams. The Grenadines have only 23 settlements and no rivers listed, but 123 of the 180 bays and coves.
 
 ### Narrowing it down
 
@@ -103,24 +100,26 @@ Using this GeoNames file, make an interactive map of Saint Vincent and the Grena
 <iframe src="{{ "/assets/maps/map1-settlements-bays.html" | relative_url }}" width="100%" height="600" style="border:0" title="Map of settlements and bays in Saint Vincent and the Grenadines"></iframe>
 *Figure 4. Our first map, with 165 settlements in orange and 180 bays and coves in blue.*
 
-This was already clearer than our Kepler map because it only shows what we need. In the Grenadines, the orange and blue dots are almost on top of each other. On the main island, some orange dots are far from any blue one. However, we still had to guess the distances by eye, and where there are many dots, they cover each other. We wanted the map to show the distance itself.
+This map shows us more clearly where the settlements and bays are. On the main island, the blue dots form a ring around the coast, and many of the orange dots sit close to it, especially around Kingstown in the south. Other orange dots are further inland, but the middle of the island is almost empty. In the Grenadines, we see the opposite: there is a lot of blue and very little orange, and the few settlements are almost touching the bays.
+
+From this, it looks like most settlements are near the sea. How far each settlement is from the sea was still the question, so we wanted the next map to show it.
 
 ### Map 2: Threads to the Sea
-
-Next, we wanted to see the distances instead of guessing them.
 
 **Prompt 2 - Drawing the threads (Claude)**
 
 ```
 Draw a line from each settlement to its nearest bay or cove, and show the distance when I click on it. Make the long lines stand out.
 ```
+<iframe src="{{ "/assets/maps/map2-threads-to-the-sea.html" | relative_url }}?v=2" width="100%" height="650" style="border:0" title="Map with a line from each settlement to its nearest bay or cove"></iframe>
+*Figure 5. Each line joins a settlement to its nearest bay or cove. Click on a line to see the distance, or use the button to find Georgetown.*
 
-<iframe src="{{ "/assets/maps/map2-threads-to-the-sea.html" | relative_url }}" width="100%" height="650" style="border:0" title="Map with a line from each settlement to its nearest bay or cove"></iframe>
-*Figure 5. Each line joins a settlement to its nearest bay or cove. Click on a line to see the distance.*
+The difference was clear straight away. In the Grenadines the lines are so short that we had to zoom in to see them. The typical (median) distance is 0.3 km, compared with 1.4 km on the main island. The longest line was on the main island which starts at Hollow Acres, a village 509 metres up in the mountains and 7 km from the nearest bay.
 
-The difference was clear straight away. In the Grenadines the lines are so short that we had to zoom in to see them. The typical (median) distance is 0.3 km, compared with 1.4 km on the main island. The longest line starts at Hollow Acres, a village 509 metres up in the mountains and 7 km from the nearest bay.
+However, when we looked closer, something was strange. On the east coast of the main island, some of the longest lines run along the shore instead of coming from inland. These villages are already next to the sea, so why were their lines so long? We clicked on Georgetown, and the map said it is 5.2 km from a bay. Then we checked the data and found the reason: the file has no bays or coves on that coast between Sandy Bay and Colonarie Bay, a gap of about 13 km. So Georgetown's line goes all the way down the coast to Colonarie Bay.
 
-However, when we looked closer, something was wrong. Some of the longest lines start on the coast. Georgetown is on the east coast, but the map says it is 5.2 km from a bay. This is because the file has no bays or coves on that coast between Sandy Bay and Colonarie Bay, a gap of about 13 km. This was misleading. We thought we were measuring how far people live from the sea, but we were really measuring how far they live from a bay that someone had named and added to GeoNames.
+This was misleading. We thought we were measuring how far settlements are from the sea, but we were really measuring how far they are from a bay that someone had added to GeoNames.
+
 
 ### Map 3: Fixing the threads
 
