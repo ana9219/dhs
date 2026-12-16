@@ -195,3 +195,4 @@ We used Claude (Anthropic) throughout this assignment. It counted the features i
 - Wu, Qiusheng. "Leaflet for Web Mapping." *Introduction to Web GIS*, 2025. https://webgis-book.gishub.org/book/chapter09.html
 - Other sources are linked in the text.
 
+★ Ready for grading ★
