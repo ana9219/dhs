@@ -41,9 +41,9 @@ Before looking at the dataset, we had a few ideas of what we wanted to explore, 
 
 We uploaded the file to Claude and gave it this prompt:
 
-```
-This is the GeoNames dataset for Saint Vincent and the Grenadines. Describe the main human and physical geography features in it. What is common, what is rare, and how many of each are there?
-```
+> ```
+> This is the GeoNames dataset for Saint Vincent and the Grenadines. Describe the main human and physical geography features in it. What is common, what is rare, and how many of each are there?
+> ```
 
 Claude counted 691 places. About two thirds are natural features and one third are human ones.
 
