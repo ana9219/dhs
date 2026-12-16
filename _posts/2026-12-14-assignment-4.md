@@ -31,15 +31,6 @@ Before forming our question, we did some research about the country, mainly in [
 - The country gained independence from Britain in 1979 and is a member of the Commonwealth.
 - Today, the economy relies on agriculture and tourism.
 
-One thing that stood out in our reading was La Soufrière, the active volcano on the main island of Saint Vincent. It has erupted several times ([Britannica](https://www.britannica.com/place/Soufriere-volcano-Saint-Vincent)):
-
-- **1812 and 1902:** Violent eruptions. The 1902 eruption caused major damage and killed around 1,600 people.
-- **1971–1972:** A series of mild eruptions, with no reported damage.
-- **1979:** Nearby communities were evacuated. Nobody died, but farmland was badly damaged.
-- **2020–2021:** Eruptions took place from 9 to 22 April 2021. More than 20,000 people had to evacuate their homes ([BBC](https://www.bbc.com/news/world-latin-america-56707956)).
-
-This made us wonder why people still live near the volcano, and how close their homes are to it.
-
 ## 2. Choosing our question
 
 ### Our first ideas
@@ -83,9 +74,10 @@ What surprised us most was how different the main island, St Vincent, is from th
 
 We ruled out two ideas. Agriculture is important to the economy, but no places in the file are categorised as farms or plantations. We also considered hotels, because we had mapped them in Fiji in class, but the dataset only has 8.
 
-Claude suggested three topics: the volcano, water, and the differences between the main island and the Grenadines. We chose the differences because they had surprised us the most. We then asked Claude for ways to narrow this down, and decided to focus on the sea. Our question became:
+Claude suggested three topics: the La Soufrière volcano, water, and the differences between the main island and the Grenadines. We chose the differences because they had surprised us the most. We then asked Claude for ways to narrow this down, and decided to focus on the sea. Our question became:
 
-> **Do people in the Grenadines live closer to the sea than people on the main island?**
+> **How does living by the sea differ between the main island and the Grenadines?**
+
 
 ## 3. Making our maps
 
@@ -102,6 +94,7 @@ Using this GeoNames file, make an interactive map of Saint Vincent and the Grena
 <iframe src="{{ "/assets/maps/map1-settlements-bays.html" | relative_url }}" width="100%" height="600" style="border:0" title="Map of settlements and bays in Saint Vincent and the Grenadines"></iframe>
 *Figure 4. Our first map, with 165 settlements in orange and 180 bays and coves in blue.*
 
+
 This map shows us more clearly where the settlements and bays are. On the main island, the blue dots form a ring around the coast, and many of the orange dots sit close to it, especially around Kingstown in the south. Other orange dots are further inland, but the middle of the island is almost empty. In the Grenadines, we see the opposite: there is a lot of blue and very little orange, and the few settlements are almost touching the bays.
 
 From this, it looks like most settlements are near the sea. How far each settlement is from the sea was still the question, so we wanted the next map to show it.
@@ -116,9 +109,9 @@ Draw a line from each settlement to its nearest bay or cove, and show the distan
 <iframe src="{{ "/assets/maps/map2-threads-to-the-sea.html" | relative_url }}?v=2" width="100%" height="650" style="border:0" title="Map with a line from each settlement to its nearest bay or cove"></iframe>
 *Figure 5. Each line joins a settlement to its nearest bay or cove. Click on a line to see the distance, or use the button to find Georgetown.*
 
-The difference was clear straight away. In the Grenadines the lines are so short that we had to zoom in to see them. The typical (median) distance is 0.3 km, compared with 1.4 km on the main island. The longest line was on the main island which starts at Hollow Acres, a village 509 metres up in the mountains and 7 km from the nearest bay.
+The difference was clear straight away. In the Grenadines the lines are so short that we had to zoom in to see them. The typical (median) distance is 0.3 km, compared with 1.4 km on the main island. The longest line is on the main island. It starts at Hollow Acres, a village 509 metres up in the mountains and 7 km from the nearest bay.
 
-However, when we looked closer, something was strange. On the east coast of the main island, some of the longest lines run along the shore instead of coming from inland. These villages are already next to the sea, so why were their lines so long? We clicked on Georgetown, and the map said it is 5.2 km from a bay. Then we checked the data and found the reason: the file has no bays or coves on that coast between Sandy Bay and Colonarie Bay, a gap of about 13 km. So Georgetown's line goes all the way down the coast to Colonarie Bay.
+However, when we looked closer, something was strange. On the east coast of the main island, some of the longest lines run along the shore instead of coming from inland. These villages are already next to the sea, so why were their lines so long? We clicked on Georgetown, and the map said it is 5.2 km from a bay. Then we checked the data and found the reason: the file has no bays or coves on that coast between Sandy Bay and Colonarie Bay, a gap of about 13 km. 
 
 This was misleading. We thought we were measuring how far settlements are from the sea, but we were really measuring how far they are from a bay that someone had added to GeoNames.
 
@@ -126,6 +119,7 @@ This was misleading. We thought we were measuring how far settlements are from t
 ### Map 3: Fixing the threads
 
 To fix this, we needed more places that mark the coast, not only bays.
+
 
 **Prompt 3 - Correcting the map (Claude)**
 
@@ -143,11 +137,10 @@ The map now uses 327 coastal places instead of 180. The biggest change is on the
 | Main island | 38% | 56% |
 | Grenadines | 91% | 100% |
 
-Our answer stayed the same: people in the Grenadines do live closer to the sea. But the gap is smaller than our first version suggested. If we had stopped at Map 2, we would have exaggerated the difference without knowing it.
 
-The corrected map also showed us who really lives inland. There are 21 settlements more than 3 km from any coastal place. All of them are on the main island, and all are at least 150 metres high.
+In the Grenadines, every settlement is within 1 km of the coast. The islands are so small that it is hard to live far from the sea. On the main island it is more mixed: just over half of the settlements are that close, and the rest are further inland. The Grenadines are still closer to the sea, but the gap between the two is smaller than Map 2 suggested, because part of it came from missing bays in the data. If we had stopped there, we would have exaggerated the difference without knowing it.
 
-This version is still not perfect. GeoNames records river as a single dot, so these distances are estimates and not exact measurements to the coastline.
+The corrected map also showed us which settlements are really inland. There are 21 settlements more than 3 km from any coastal place. They are all on the main island, and they are all at least 150 metres high, so living inland there also means living up in the mountains. This version is still not perfect. GeoNames records each river as a single dot, so these distances are estimates and not exact measurements to the coastline.
 
 ### Map 4: Bringing in the mountains
 
@@ -164,30 +157,41 @@ Now add elevation. Show each settlement by how far it is from the sea and how hi
 
 The chart shows how different the two places are. All the Grenadines dots are squeezed into the bottom left corner, so every settlement is close to the sea, and only one is higher than 100 metres. The main island dots are spread across the whole chart, and they go up as they move to the right. Settlements within 1 km of the coast are usually about 24 metres high, while the ones more than 3 km away are usually about 250 metres high. So on Saint Vincent, moving away from the sea usually means going up.
 
-A few dots did not fit this pattern. The one that caught our attention was Falls of Baleine, which is less than 1 km from the coast but 284 metres high. When we looked it up, we found that it is actually [a waterfall](https://www.wondermondo.com/falls-of-baleine/), not a village, and it is only about 100 metres from the shore. So GeoNames has the wrong category. Six settlements are also missing from the chart because the file has no elevation for them.
+A few dots did not fit this pattern. The one that caught our attention was Falls of Baleine, which is less than 1 km from the coast but 284 metres high. When we looked it up, we found that it is actually [a waterfall](https://www.wondermondo.com/falls-of-baleine/), not a village, and it is only about 100 metres from the shore. GeoNames lists it as `PPL`, which means "populated place", even though it has a separate code for waterfalls. The dot is probably in the wrong spot too, which would explain the height. We cannot know why this happened, but it means that at least one of our 165 settlements is not a settlement at all, and there may be others we did not notice. Six settlements are also missing from the chart because the file has no elevation for them.
 
+## 4.  Map design
 
-## 4. Reflection
+To make the maps, we shared the assignment with Claude and told it that we wanted to make the most of what AI can do with maps. We kept our prompts simple and did not give it specific design instructions, because we were worried that too many details would limit what it suggested. This meant that many of the design choices were Claude's, not ours, but we were happy with the results. It darkened the satellite background so the lines and dots stand out, and made the longest lines thicker and brighter. In Map 4, it gave the two island groups different shapes as well as colours, so readers do not have to rely on colour alone. It also added a search box, which makes it a lot easier to find a specific village.
 
-Muehlenhaus writes that prompting is about learning to "express design intent precisely enough that it can be delegated" (25). Map 2 showed us what happens when the intent is not precise enough. We asked for a line to the nearest bay, and that is exactly what we got. But what we really wanted to know was the distance to the sea. The map did what we said, not what we meant.
+This worked well for how the maps look, but not always for what they show. Muehlenhaus writes that prompting literacy is about learning to "express design intent precisely enough that it can be delegated" (25). Map 2 showed us what happens when the intent is not precise enough. We asked for a line to the nearest bay, and that is exactly what we got, but what we really wanted to know was the distance to the sea. The map did what we said, not what we meant.
 
-It also looked convincing. Claude first told us that the long lines showed villages far inland. After making the map, it pointed out that some of them started on the coast, and we checked Georgetown ourselves. Gandhi says that when working with AI agents, "you need to spend most of your time validating the results" (section 2.5). This was true for us. Making each map took minutes, but checking what it really showed took much longer.
+## 5. Reflection
 
-Not every choice came from Claude. It first suggested a question about the volcano, but we did not like it and chose to compare the islands instead. Wu recommends layer switching to "give users control over base maps and overlays" (section 9.4.3). We used this idea differently in Map 3, where the switch lets readers compare our mistake with the corrected version.
+The hardest part was that Map 2 looked convincing even though it was misleading. Claude first told us that the long lines showed villages far inland. After making the map, it pointed out that some of them started on the coast, and we checked Georgetown ourselves. Gandhi says that when working with AI agents, "you need to spend most of your time validating the results" (section 2.5). We understood this better after Map 2, because the map looked finished before it was actually right.
 
-The missing data taught us the most. Kitchin and Lauriault write that "data do not pre-exist their generation; they do not arise from nowhere" (6). We saw this three times: 306 places had no parish, part of the east coast had no bays, and a waterfall was listed as a populated place. If we had trusted GeoNames, we would have described its gaps as if they were the geography of the country.
+The missing data taught us the most. In Assignment 1, I (Alyaa) mapped Greece and noticed something similar. There were hotels all along the coast, but only eight schools and four forests in the whole country. In Athens, only one historical site was listed, and the Acropolis was classified as a hill instead. I explained this by looking at who actually contributes to the data. Hotels and booking sites have a reason to keep their locations online and updated, but forests and ruins don't have anyone doing that for them. GeoNames also relies partly on volunteers, who may not have the time to add everything that is missing.
+
+We expected to find a similar reason here, but Saint Vincent was different. When we looked at the update dates, we found that 289 of the 306 places with no parish were last edited over just three days in October 2016. Most of them, 213, are in the Grenadines, and 93 of those are bays and coves. Then, around June 2023, another 99 places seem to have been added together. All of them are on the main island, and 59 are settlements. So the Grenadines may look like a place of bays, and the main island like a place of villages, partly because of what people chose to add each time.
+
+This is what Kitchin and Lauriault mean when they write that "data do not pre-exist their generation; they do not arise from nowhere" (6). In Greece, the data seemed to be shaped by tourism. In Saint Vincent and the Grenadines, it looks like it was shaped by these edits. We started by asking how the islands are different, but we also ended up learning how differently they were recorded.
 
 Our maps show where places are, but not how people live there. Only 37 of the 165 settlements have a population number, so a small village and a large town look the same. If we continued, we would add census data and a real coastline.
 
-## Use of AI
+So how does living by the sea differ? In the Grenadines, every settlement is close to the sea and almost all are low. On the main island, people live both by the coast and high up inland. But this is only the answer that GeoNames allows us to see.
 
-We used Claude (Anthropic) throughout this assignment. It counted the features in the dataset, suggested possible questions and map ideas, helped word our prompts, wrote the code for Maps 1 to 4, and edited our kepler.gl export so the two sides could be compared. It also helped us draft and edit the text and find quotes from the readings. We chose the country and the question, made the kepler.gl map, and checked the results.
+## Use of AI
+We used Claude (Anthropic) throughout this assignment. It counted the features in the dataset, suggested possible questions and map ideas, helped word our prompts, wrote the code for Maps 1 to 4, and guided us on how to edit our kepler.gl map so the two sides could be compared. 
+
+
+## Tools
+- Anthropic. *Claude* (Claude Opus 5.5).
 
 ## References
 
 - GeoNames. Data dump for Saint Vincent and the Grenadines (VC). https://download.geonames.org/export/dump/
 - Gandhi, Ujaval. *Agentic Coding for Geospatial*. Spatial Thoughts. https://courses.spatialthoughts.com/agentic-coding-geospatial.html
 - Kitchin, Rob, and Tracey P. Lauriault. "Toward Critical Data Studies: Charting and Unpacking Data Assemblages and Their Work." *Thinking Big Data in Geography*, University of Nebraska Press, 2018. https://kitchin.org/wp-content/uploads/2020/02/towards-critical-data-studies-2018.pdf
-- Muehlenhaus, Ian. *Prompt Cartography*. [ADD PUBLISHER AND YEAR]
+- Muehlenhaus, Ian. *Prompt Cartography: Interactive Web Map Design with LLMs*. CRC Press, 2026.
 - Wu, Qiusheng. "Leaflet for Web Mapping." *Introduction to Web GIS*, 2025. https://webgis-book.gishub.org/book/chapter09.html
 - Other sources are linked in the text.
+
