@@ -3,7 +3,7 @@
 layout: single
 title: "Assignment 2"
 excerpt: "By Sara Alremeithi and Alyaa Alzahmi""
-tagline: "Mapping Saint-Sauveur in the 1890-91 Quebec City Pocket Directory with LLMs"
+tagline: "Mapping 1 the Road: Comparing Manual and Automated Geocoding"
 date: 2026-11-04
 show_date: true
 read_time: true
