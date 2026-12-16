@@ -1,13 +1,19 @@
----
 
+---
 layout: single
 title: "Assignment 1"
-date: 2026-10-01
 excerpt: "By Alyaa Alzahmi"
-
+tagline: "Mapping Greece with GeoNames: What the Data Shows and Leaves Out"
+date: 2026-10-01
+show_date: true
+read_time: true
+toc: true
+toc_label: "Contents"
+toc_sticky: true
 header:
-  teaser: /assets/images/greece-banner.jpg
-
+  teaser: /assets/images/qc.jpg
+  overlay_image: /assets/images/qc.jpg
+  overlay_filter: 0.5
 ---
 
 
