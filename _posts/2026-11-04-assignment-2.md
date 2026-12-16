@@ -1,13 +1,21 @@
----
 
+---
 layout: single
 title: "Assignment 2"
+excerpt: "By Sara Alremeithi and Alyaa Alzahmi""
+tagline: "Mapping Saint-Sauveur in the 1890-91 Quebec City Pocket Directory with LLMs"
 date: 2026-11-04
-excerpt: "By Sara Alremeithi and Alyaa Alzahmi"
+show_date: true
+read_time: true
+toc: true
+toc_label: "Contents"
+toc_sticky: true
 header:
   teaser: /assets/images/road.jpg
+  overlay_image: /assets/images/road.jpg
+  overlay_filter: 0.5
+  ---
 
----
 
 <iframe src="{{ site.baseurl }}/assets/maps/interactive_map.html"
         width="100%"
