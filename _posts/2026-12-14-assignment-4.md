@@ -53,12 +53,13 @@ This is the GeoNames dataset for Saint Vincent and the Grenadines. Describe the 
 ```
 
 Claude counted 691 places. About two thirds are natural features and one third are human ones.
+
 | Type of place | Count | Most common |
 |---|---|---|
 | Natural features | 476 | Bays and coves (180) |
 | Human features | 206 | Towns, villages and neighbourhoods (165) |
-| Mixed, such as parks and general areas | 9 | |
-| **Total** | **691** | |
+| Mixed, such as parks and general areas | 9 | - |
+| **Total** | **691** | - |
 
 
 ![Claude's table of physical features, including 180 bays and coves, 82 points, 53 islands and islets and 47 rivers and streams]({{ "/assets/images/a4-physical.png" | relative_url }})
