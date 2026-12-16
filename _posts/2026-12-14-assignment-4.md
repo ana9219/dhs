@@ -98,6 +98,8 @@ Claude suggested three topics: the La Soufrière volcano, water, and the differe
 
 ## 3. Making our maps
 
+All four maps were made with Leaflet, a tool for building interactive web maps. Claude wrote the code from our prompts.
+
 ### Map 1: Where are the villages and the bays?
 
 We wanted to start simple, with only the two features in our question.
@@ -172,9 +174,13 @@ Now add elevation. Show each settlement by how far it is from the sea and how hi
 <iframe src="{{ "/assets/maps/map4-sea-and-mountains.html" | relative_url }}" width="100%" height="650" style="border:0" title="Map and chart showing how far each settlement is from the coast and how high up it is"></iframe>
 *Figure 7. Each settlement on the map and on a chart of distance and height. Click on one, or search for a village by name.*
 
-The chart shows how different the two places are. All the Grenadines dots are squeezed into the bottom left corner, so every settlement is close to the sea, and only one is higher than 100 metres. The main island dots are spread across the whole chart, and they go up as they move to the right. Settlements within 1 km of the coast are usually about 24 metres high, while the ones more than 3 km away are usually about 250 metres high. So on Saint Vincent, moving away from the sea usually means going up.
+The chart shows how different the two places are. All the Grenadines dots are squeezed into the bottom left corner, so every settlement is close to the sea, and only one is higher than 100 metres. The main island dots are spread across the whole chart, and they go up as they move to the right. Settlements within 1 km of the coast are usually about 24 metres high, while the ones more than 3 km away are usually about 250 metres high. So on Saint Vincent, moving away from the sea usually means going up. Also, six settlements are missing from the chart because the file has no elevation for them.
 
-A few dots did not fit this pattern. The one that caught our attention was Falls of Baleine, which is less than 1 km from the coast but 284 metres high. When we looked it up, we found that it is actually [a waterfall](https://www.wondermondo.com/falls-of-baleine/), not a village, and it is only about 100 metres from the shore. GeoNames lists it as `PPL`, which means "populated place", even though it has a separate code for waterfalls. The dot is probably in the wrong spot too, which would explain the height. We cannot know why this happened, but it means that at least one of our 165 settlements is not a settlement at all, and there may be others we did not notice. Six settlements are also missing from the chart because the file has no elevation for them.
+A few dots did not fit this pattern. The one that caught our attention was Falls of Baleine, which is less than 1 km from the coast but 284 metres high. When we looked it up, we found that it is actually [a waterfall](https://www.wondermondo.com/falls-of-baleine/), not a village, and it is only about 100 metres from the shore. GeoNames lists it as `PPL`, which means "populated place", even though it has a separate code for waterfalls. We cannot know why this happened, but it means that at least one of our 165 settlements is not a settlement at all, and there may be others we did not notice.
+
+Rosehall is another interesting point. It is a real village, and [Wikipedia](https://en.wikipedia.org/wiki/Rose_Hall,_Saint_Vincent_and_the_Grenadines) describes it as the highest settlement in the country, at 1,142 feet (about 348 metres). Our data gives almost the same height, 341 metres. But five other settlements in the file are higher, including Hollow Acres at 509 metres. None of those five has a population number, while Rosehall has 954 people. They could be very small, or no longer lived in, but the data does not tell us.
+
+Six settlements are also missing from the chart because the file has no elevation for them.
 
 ## 4.  Map design
 
@@ -193,6 +199,8 @@ We expected to find a similar reason here, but Saint Vincent was different. When
 This is what Kitchin and Lauriault mean when they write that "data do not pre-exist their generation; they do not arise from nowhere" (6). In Greece, the data seemed to be shaped by tourism. In Saint Vincent and the Grenadines, it looks like it was shaped by these edits. We started by asking how the islands are different, but we also ended up learning how differently they were recorded.
 
 Our maps show where places are, but not how people live there. Only 37 of the 165 settlements have a population number, so a small village and a large town look the same. If we continued, we would add census data and a real coastline.
+
+For someone interested in the humanities, we think the most useful map is Map 3, because it shows the mistake and the correction together. It is not only about villages and the sea, but also about how places get recorded and who decides what is included. Compared with R in Assignment 1, prompting was much faster and gave us more freedom, but it also made it easier to accept a map without understanding how it was made. Claude could build the maps, but we still had to decide what to ask, what to believe and what it meant.
 
 So how does living by the sea differ? In the Grenadines, every settlement is close to the sea and almost all are low. On the main island, people live both by the coast and high up inland. But this is only the answer that GeoNames allows us to see.
 
