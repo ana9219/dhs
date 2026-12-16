@@ -145,7 +145,7 @@ Our answer stayed the same: people in the Grenadines do live closer to the sea. 
 
 The corrected map also showed us who really lives inland. There are 21 settlements more than 3 km from any coastal place. All of them are on the main island, and all are at least 150 metres high.
 
-This version is still not perfect. GeoNames stores each river as a single dot, usually near its mouth, so these distances are estimates and not exact measurements to the coastline.
+This version is still not perfect. GeoNames records river as a single dot, so these distances are estimates and not exact measurements to the coastline.
 
 ### Map 4: Bringing in the mountains
 
@@ -160,6 +160,8 @@ Now add elevation. Show each settlement by how far it is from the sea and how hi
 <iframe src="{{ "/assets/maps/map4-sea-and-mountains.html" | relative_url }}" width="100%" height="650" style="border:0" title="Map and chart showing how far each settlement is from the coast and how high up it is"></iframe>
 *Figure 7. Each settlement on the map and on a chart of distance and height. Click on one, or search for a village by name.*
 
-The chart shows two very different ways of living on these islands. The Grenadines are squeezed into the bottom corner: every settlement is close to the sea, and only one is above 100 metres. The main island spreads across the whole chart. Its settlements within 1 km of the coast have a typical (median) height of about 24 metres, while those more than 3 km away are at about 250 metres. On Saint Vincent, moving away from the sea usually means moving up.
+The chart shows how different the two places are. All the Grenadines dots are squeezed into the bottom left corner, so every settlement is close to the sea, and only one is higher than 100 metres. The main island dots are spread across the whole chart, and they go up as they move to the right. Settlements within 1 km of the coast are usually about 24 metres high, while the ones more than 3 km away are usually about 250 metres high. So on Saint Vincent, moving away from the sea usually means going up.
 
-There are exceptions, and they were the most interesting part. Falls of Baleine is less than 1 km from the coast but 284 metres high. When we looked it up, we found that it is a waterfall, not a village, even though GeoNames lists it as a populated place. This reminded us of the Acropolis, which was classified as a hill in the Greek data we used for Assignment 1. Six settlements are also missing from the chart because the file has no elevation for them.
+A few dots did not fit this pattern. The one that caught our attention was Falls of Baleine, which is less than 1 km from the coast but 284 metres high. When we looked it up, we found that it is actually [a waterfall](https://www.wondermondo.com/falls-of-baleine/), not a village, and it is only about 100 metres from the shore. So GeoNames has the wrong category. Six settlements are also missing from the chart because the file has no elevation for them.
+
+
