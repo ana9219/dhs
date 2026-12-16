@@ -71,7 +71,9 @@ Two things stood out to us. First, the sea dominates this dataset: there are mor
 
 ### Seeing the data in Kepler
 
-Next, we wanted to see the places on a map. The GeoNames file is a TXT file, so we first converted it to CSV using Google Sheets. When we uploaded it to kepler.gl, it showed 690 rows instead of 691. The file has no header, so Kepler had used the first place as the column names. We added the column names ourselves and uploaded it again.
+Next, we wanted to see the places on a map. The GeoNames file is a TXT file, so we first converted it to CSV using Google Sheets. When we uploaded it to kepler.gl, it showed 690 rows instead of 691. The file has no header, so Kepler had used the first place as the column names. We added the column names ourselves and uploaded it again. 
+
+The first map we got after uploading the data was sorted by `admin1`. Claude then told us to change it to `feature_class`, and we saw a big difference between the two. We were going to add a screenshot of each one, but we decided that a slider would look neater and make them easier to compare. Claude helped us add it by editing the map file we exported from Kepler.
 
 <iframe src="{{ "/assets/maps/keplervc.html" | relative_url }}?v=2" width="100%" height="700" style="border:0" title="Interactive kepler.gl map of Saint Vincent and the Grenadines, comparing places coloured by parish and by type of feature"></iframe>
 *Figure 3. Our interactive kepler.gl map. Drag the line to compare. Left: coloured by parish (`admin1`). Right: coloured by type of feature (`feature_class`). Data from GeoNames.*
