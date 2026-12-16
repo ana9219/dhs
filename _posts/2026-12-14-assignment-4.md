@@ -17,6 +17,8 @@ header:
 
 ## Introduction
 
+Saint Vincent and the Grenadines is one country, but its islands are very different from each other. In this assignment, we used GeoNames data and Claude to map where its settlements are and how close they are to the sea, comparing the main island with the Grenadines. We made four maps, each one fixing or adding to the one before. Along the way, we learned that a map can look convincing and still be misleading, because it can only show what is in the data.
+
 ## 1. Choosing our country and research
 
 To choose our country, we knew we wanted to work on a country in the Caribbean. After some research, we initially settled on Grenada. But when we looked at it on Google Maps, we noticed other countries nearby that we knew nothing about. We chose Saint Vincent and the Grenadines because it looked interesting and was completely new to us.
@@ -34,7 +36,7 @@ One thing that stood out in our reading was La Soufrière, the active volcano on
 - **1812 and 1902:** Violent eruptions. The 1902 eruption caused major damage and killed around 1,600 people.
 - **1971–1972:** A series of mild eruptions, with no reported damage.
 - **1979:** Nearby communities were evacuated. Nobody died, but farmland was badly damaged.
-- **2020–2021:** Eruptions took place from 9 to 22 April 2021. More than 20,000 people had to evacuate their homes [BBC](https://www.bbc.com/news/world-latin-america-56707956).
+- **2020–2021:** Eruptions took place from 9 to 22 April 2021. More than 20,000 people had to evacuate their homes ([BBC](https://www.bbc.com/news/world-latin-america-56707956)).
 
 This made us wonder why people still live near the volcano, and how close their homes are to it.
 
@@ -71,7 +73,7 @@ Next, we wanted to see the places on a map. The GeoNames file is a TXT file, so 
 
 The left side of the map is coloured by `admin1`, a column in the GeoNames file that stands for "first-level administrative division". This means the largest regions a country is divided into, like the emirates in the UAE. In Saint Vincent and the Grenadines, these regions are called parishes, and there are six: five on the main island and one for the Grenadines. The right side is coloured by `feature_class`, the column that says what type of place each one is, such as a settlement, a water feature or a hill.
 
-When we dragged the line across the map, the first thing we noticed was that the type of feature side had many more dots, even though both sides use the same file. We checked the data to find out why. Every place has a `feature_class`, so every dot gets a colour. But 306 of the 691 places have nothing written in the `admin1` column, so Kepler had no value to colour them with and they did not appear. 
+When we dragged the line across the map, the first thing we noticed was that the type of feature side had many more dots, even though both sides use the same file. We checked the data to find out why. Every place has a `feature_class`, so every dot gets a colour. But 306 of the 691 places have nothing written in the `admin1` column, so Kepler had no value to colour them with and they did not appear. The places were always in the data, but our choice of colour decided whether we could see them or not.
 
 ### What surprised us
 
@@ -165,3 +167,27 @@ The chart shows how different the two places are. All the Grenadines dots are sq
 A few dots did not fit this pattern. The one that caught our attention was Falls of Baleine, which is less than 1 km from the coast but 284 metres high. When we looked it up, we found that it is actually [a waterfall](https://www.wondermondo.com/falls-of-baleine/), not a village, and it is only about 100 metres from the shore. So GeoNames has the wrong category. Six settlements are also missing from the chart because the file has no elevation for them.
 
 
+## 4. Reflection
+
+Muehlenhaus writes that prompting is about learning to "express design intent precisely enough that it can be delegated" (25). Map 2 showed us what happens when the intent is not precise enough. We asked for a line to the nearest bay, and that is exactly what we got. But what we really wanted to know was the distance to the sea. The map did what we said, not what we meant.
+
+It also looked convincing. Claude first told us that the long lines showed villages far inland. After making the map, it pointed out that some of them started on the coast, and we checked Georgetown ourselves. Gandhi says that when working with AI agents, "you need to spend most of your time validating the results" (section 2.5). This was true for us. Making each map took minutes, but checking what it really showed took much longer.
+
+Not every choice came from Claude. It first suggested a question about the volcano, but we did not like it and chose to compare the islands instead. Wu recommends layer switching to "give users control over base maps and overlays" (section 9.4.3). We used this idea differently in Map 3, where the switch lets readers compare our mistake with the corrected version.
+
+The missing data taught us the most. Kitchin and Lauriault write that "data do not pre-exist their generation; they do not arise from nowhere" (6). We saw this three times: 306 places had no parish, part of the east coast had no bays, and a waterfall was listed as a populated place. If we had trusted GeoNames, we would have described its gaps as if they were the geography of the country.
+
+Our maps show where places are, but not how people live there. Only 37 of the 165 settlements have a population number, so a small village and a large town look the same. If we continued, we would add census data and a real coastline.
+
+## Use of AI
+
+We used Claude (Anthropic) throughout this assignment. It counted the features in the dataset, suggested possible questions and map ideas, helped word our prompts, wrote the code for Maps 1 to 4, and edited our kepler.gl export so the two sides could be compared. It also helped us draft and edit the text and find quotes from the readings. We chose the country and the question, made the kepler.gl map, and checked the results.
+
+## References
+
+- GeoNames. Data dump for Saint Vincent and the Grenadines (VC). https://download.geonames.org/export/dump/
+- Gandhi, Ujaval. *Agentic Coding for Geospatial*. Spatial Thoughts. https://courses.spatialthoughts.com/agentic-coding-geospatial.html
+- Kitchin, Rob, and Tracey P. Lauriault. "Toward Critical Data Studies: Charting and Unpacking Data Assemblages and Their Work." *Thinking Big Data in Geography*, University of Nebraska Press, 2018. https://kitchin.org/wp-content/uploads/2020/02/towards-critical-data-studies-2018.pdf
+- Muehlenhaus, Ian. *Prompt Cartography*. [ADD PUBLISHER AND YEAR]
+- Wu, Qiusheng. "Leaflet for Web Mapping." *Introduction to Web GIS*, 2025. https://webgis-book.gishub.org/book/chapter09.html
+- Other sources are linked in the text.
