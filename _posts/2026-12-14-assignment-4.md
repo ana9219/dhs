@@ -53,14 +53,21 @@ This is the GeoNames dataset for Saint Vincent and the Grenadines. Describe the 
 ```
 
 Claude counted 691 places. About two thirds are natural features and one third are human ones.
+| Type of place | Count | Most common |
+|---|---|---|
+| Natural features | 476 | Bays and coves (180) |
+| Human features | 206 | Towns, villages and neighbourhoods (165) |
+| Mixed, such as parks and general areas | 9 | |
+| **Total** | **691** | |
 
-![Table of physical features, led by 180 bays and coves, 82 points and 53 islands and islets]({{ "/assets/images/a4-physical.png" | relative_url }})
-*Figure 1. Claude's count of the physical features.*
 
-![Table of human features, led by 165 towns, villages and neighbourhoods]({{ "/assets/images/a4-human.png" | relative_url }})
-*Figure 2. Claude's count of the human features.*
+![Claude's table of physical features, including 180 bays and coves, 82 points, 53 islands and islets and 47 rivers and streams]({{ "/assets/images/a4-physical.png" | relative_url }})
+*Figure 1. The 476 natural features. Most of them are connected to the sea, such as bays, points and islands.*
 
-There are more bays and coves than settlements, which shows how much the sea dominates this dataset. No schools, churches or shops are listed, which probably says more about what GeoNames records than about the country itself.
+![Claude's table of human features, including 165 settlements, 8 airport entries and 8 hotels]({{ "/assets/images/a4-human.png" | relative_url }})
+*Figure 2. The 206 human features. Most of them are settlements, and everything else is rare.*
+
+Two things stood out to us. First, the sea dominates this dataset: there are more bays and coves (180) than settlements (165). Second, some everyday places are missing. No schools, churches or shops are listed, which probably says more about what GeoNames records than about the country itself.
 
 ### Seeing the data in Kepler
 
