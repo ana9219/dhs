@@ -1,9 +1,8 @@
-
 ---
 layout: single
 title: "Assignment 2"
-excerpt: "By Sara Alremeithi and Alyaa Alzahmi""
-tagline: "Mapping 1 the Road: Comparing Manual and Automated Geocoding"
+excerpt: "By Sara Alremeithi and Alyaa Alzahmi"
+tagline: "Mapping the Road: Comparing Manual and Automated Geocoding"
 date: 2026-11-04
 show_date: true
 read_time: true
@@ -14,8 +13,7 @@ header:
   teaser: /assets/images/road.jpg
   overlay_image: /assets/images/road.jpg
   overlay_filter: 0.5
-  ---
-
+---
 
 <iframe src="{{ site.baseurl }}/assets/maps/interactive_map.html"
         width="100%"
