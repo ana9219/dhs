@@ -17,7 +17,7 @@ header:
 
 
 [![Book Cover of The Road 1 by Ross Goodwin]({{ '/assets/images/theroad.png' | relative_url }})]({{ '/assets/images/theroad.png' | relative_url }})
-*Book Cover of 1 the Road by Ross Goodwin*
+*Book Cover of 1 the Road by Ross Goodwin.*
 
 <iframe src="{{ site.baseurl }}/assets/maps/interactive_map.html"
         width="100%"
